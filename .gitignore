@@ -1,21 +1,28 @@
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-
+# Virtual environment — সবচেয়ে important
+Lib/
+Scripts/
 venv/
 .venv/
 env/
+CACHEDIR.TAG
+pyvenv.cfg
 
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# PyCharm
 .idea/
 
+# VSCode / PlatformIO
 .vscode/
-
-data/
-
-.DS_Store
-Thumbs.db
-
 firmware/.pio/
 firmware/.vscode/
+
+# Generated data
+data/
+
+# OS files
+.DS_Store
+Thumbs.db
